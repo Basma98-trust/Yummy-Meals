@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Link Fav Icon -->
+    <link rel="shortcut icon" href="./imgs/logo.png" type="image/x-icon" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Yummy Exam</title>
+  </head>
+  <body>
+    <!-- Side Bar -->
+    <div
+      class="side-nav-menu min-vh-100 position-fixed d-flex top-0"
+      style="left: -256.562px"
+    >
+      <div
+        class="nav-tab d-flex flex-column justify-content-between min-vh-100 p-4 bg-black"
+      >
+        <div class="links text-white">
+          <ul class="list-unstyled">
+            <li id="searchLink" class="py-2 position-relative cursor-pointer">
+              Search
+            </li>
+            <li
+              id="categoriesLink"
+              class="py-2 position-relative cursor-pointer"
+            >
+              Categories
+            </li>
+            <li id="areasLink" class="py-2 position-relative cursor-pointer">
+              Area
+            </li>
+            <li
+              id="ingredientsLink"
+              class="py-2 position-relative cursor-pointer"
+            >
+              Ingredients
+            </li>
+            <li id="contactLink" class="py-2 position-relative cursor-pointer">
+              Contact Us
+            </li>
+          </ul>
+        </div>
+        <div class="nav-footer">
+          <div class="icons d-flex flex-wrap">
+            <a href="#" class="text-decoration-none text-white"
+              ><i class="fa-brands fa-facebook"></i
+            ></a>
+            <a href="#" class="text-decoration-none text-white"
+              ><i class="fa-brands fa-twitter"></i
+            ></a>
+            <a href="#" class="text-decoration-none text-white"
+              ><i class="fa-solid fa-globe"></i
+            ></a>
+          </div>
+          <div class="footer">
+            <p class="text-white">Copyright © 2019 All Rights Reserved.</p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="nav-header d-flex flex-column justify-content-between align-items-center py-4 text-center px-2 bg-white text-black"
+      >
+        <img
+          class="img-fluid"
+          width="50px"
+          src="./imgs/logo.png"
+          alt="logo photo image"
+        />
+        <i class="fa-solid open-close-icon fa-2x fa-align-justify"></i>
+        <div
+          class="d-flex flex-column justify-content-center align-items-center gap-2"
+        >
+          <a href="#0" class="text-decoration-none text-black"
+            ><i class="fa-solid fa-globe d-block fs-6"></i
+          ></a>
+          <a href="#0" class="text-decoration-none text-black"
+            ><i class="fa-solid fa-share-nodes fs-6"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main content -->
+    <div class="main-content p-5">
+      <div class="container">
+        <div class="row" id="mealsContainer">
+          <!-- Meals will appear here -->
+        </div>
+      </div>
+    </div>
+
+    <div class="loader-overlay">
+      <span class="loader"></span>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <!-- Main JS (ES Modules) -->
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
